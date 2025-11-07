@@ -1,0 +1,287 @@
+{
+  "brand": "Grill & Sazón",
+  "phone": "+50769234707",
+  "address": "Ciudad de Panamá",
+  "headline": "Fuego real. Sabor real.",
+  "subhead": "Cocina al barril, pepitos, hamburguesas y ribs.",
+  "hero": "assets/placeholder.jpg",
+  "tags": [
+    "Extras",
+    "Bebidas",
+    "Hamburguesas",
+    "Pepitos",
+    "Al barril"
+  ],
+  "promos": [
+    {
+      "name": "Promo 1",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg"
+    },
+    {
+      "name": "Promo 2",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg"
+    },
+    {
+      "name": "Promo 3",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg"
+    },
+    {
+      "name": "Promo 4",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg"
+    },
+    {
+      "name": "Promo 5",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg"
+    },
+    {
+      "name": "Promo 6",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg"
+    },
+    {
+      "name": "Promo 7",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg"
+    },
+    {
+      "name": "Promo 8",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg"
+    },
+    {
+      "name": "Promo 9",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg"
+    },
+    {
+      "name": "Promo 10",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg"
+    }
+  ],
+  "combos": [
+    {
+      "name": "peito",
+      "price": 11.88,
+      "desc": "",
+      "img": "assets/placeholder.jpg"
+    },
+    {
+      "name": "Combo 1",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg"
+    },
+    {
+      "name": "Combo 2",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg"
+    },
+    {
+      "name": "Combo 3",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg"
+    },
+    {
+      "name": "Combo 4",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg"
+    },
+    {
+      "name": "Combo 5",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg"
+    },
+    {
+      "name": "Combo 6",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg"
+    },
+    {
+      "name": "Combo 7",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg"
+    },
+    {
+      "name": "Combo 8",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg"
+    },
+    {
+      "name": "Combo 9",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg"
+    },
+    {
+      "name": "Combo 10",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg"
+    }
+  ],
+  "menu": [
+    {
+      "name": "Menú 1",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg",
+      "cat": "Extras"
+    },
+    {
+      "name": "Menú 2",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg",
+      "cat": "Bebidas"
+    },
+    {
+      "name": "Menú 3",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg",
+      "cat": "Hamburguesas"
+    },
+    {
+      "name": "Menú 4",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg",
+      "cat": "Pepitos"
+    },
+    {
+      "name": "Menú 5",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg",
+      "cat": "Al barril"
+    },
+    {
+      "name": "Menú 6",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg",
+      "cat": "Extras"
+    },
+    {
+      "name": "Menú 7",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg",
+      "cat": "Bebidas"
+    },
+    {
+      "name": "Menú 8",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg",
+      "cat": "Hamburguesas"
+    },
+    {
+      "name": "Menú 9",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg",
+      "cat": "Pepitos"
+    },
+    {
+      "name": "Menú 10",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg",
+      "cat": "Al barril"
+    },
+    {
+      "name": "Menú 11",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg",
+      "cat": "Extras"
+    },
+    {
+      "name": "Menú 12",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg",
+      "cat": "Bebidas"
+    },
+    {
+      "name": "Menú 13",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg",
+      "cat": "Hamburguesas"
+    },
+    {
+      "name": "Menú 14",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg",
+      "cat": "Pepitos"
+    },
+    {
+      "name": "Menú 15",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg",
+      "cat": "Al barril"
+    },
+    {
+      "name": "Menú 16",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg",
+      "cat": "Extras"
+    },
+    {
+      "name": "Menú 17",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg",
+      "cat": "Bebidas"
+    },
+    {
+      "name": "Menú 18",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg",
+      "cat": "Hamburguesas"
+    },
+    {
+      "name": "Menú 19",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg",
+      "cat": "Pepitos"
+    },
+    {
+      "name": "Menú 20",
+      "price": 0,
+      "desc": "",
+      "img": "assets/placeholder.jpg",
+      "cat": "Al barril"
+    }
+  ]
+}
